@@ -1,0 +1,28 @@
+.panel {
+  border: 2px solid #d9d9d9;
+  background: #f6f6f6;
+  border-radius: 12px;
+}
+
+.slider-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.site-header .navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.site-footer {
+  margin-top: 30px;
+}
+
+@media (max-width: 767px) {
+  .slider-img {
+    height: 220px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
